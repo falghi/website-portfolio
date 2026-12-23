@@ -1,0 +1,12 @@
+{
+  "mcp": {
+    "servers": {
+      "playwright": {
+        "type": "local",
+        "command": ["pnpm", "dlx", "@playwright/mcp@0.0.86"],
+        "disabled": false,
+        "codemode": true
+      }
+    }
+  }
+}
